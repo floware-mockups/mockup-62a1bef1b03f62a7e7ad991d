@@ -1,0 +1,236 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione e aggiornamento delle presenze, degli orari e delle attività svolte nel laboratorio didattico immaginario Lumo.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze-laboratorio",
+      "title": "Presenze",
+      "description": "Registro giornaliero delle entrate, delle uscite e delle attività del laboratorio Lumo.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Attività completate",
+          "value": "5"
+        },
+        {
+          "label": "Uscite registrate",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Nubi",
+          "09:00",
+          "11:00",
+          "Esperimenti con colori naturali"
+        ],
+        [
+          "12/05/2025",
+          "Vela",
+          "09:05",
+          "11:00",
+          "Costruzione di piccoli ponti"
+        ],
+        [
+          "12/05/2025",
+          "Lumo",
+          "09:10",
+          "11:00",
+          "Osservazione delle foglie"
+        ],
+        [
+          "13/05/2025",
+          "Nubi",
+          "14:00",
+          "16:00",
+          "Esperimenti con colori naturali"
+        ],
+        [
+          "13/05/2025",
+          "Vela",
+          "14:05",
+          "16:00",
+          "Disegno di mappe immaginarie"
+        ],
+        [
+          "13/05/2025",
+          "Lumo",
+          "14:10",
+          "16:00",
+          "Costruzione di piccoli ponti"
+        ],
+        [
+          "14/05/2025",
+          "Nubi",
+          "09:00",
+          "—",
+          "Osservazione delle foglie"
+        ],
+        [
+          "14/05/2025",
+          "Vela",
+          "09:05",
+          "11:00",
+          "Disegno di mappe immaginarie"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ]
+    },
+    {
+      "id": "attivita-laboratorio",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività didattiche annotate durante gli incontri del laboratorio.",
+      "metrics": [
+        {
+          "label": "Attività in elenco",
+          "value": "6"
+        },
+        {
+          "label": "Partecipanti coinvolti",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Materiali",
+        "Durata",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Esperimenti con colori naturali",
+          "Carta, foglie, pigmenti",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "12/05/2025",
+          "Costruzione di piccoli ponti",
+          "Stecchi, filo, cartoncino",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "12/05/2025",
+          "Osservazione delle foglie",
+          "Lenti, quaderni",
+          "1 ora",
+          "Completata"
+        ],
+        [
+          "13/05/2025",
+          "Disegno di mappe immaginarie",
+          "Carta, matite colorate",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "13/05/2025",
+          "Costruzione di piccoli ponti",
+          "Stecchi, filo, cartoncino",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "14/05/2025",
+          "Osservazione delle foglie",
+          "Lenti, quaderni",
+          "In corso",
+          "Da completare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Materiali",
+        "Durata",
+        "Esito"
+      ]
+    },
+    {
+      "id": "partecipanti",
+      "title": "Partecipanti",
+      "description": "Elenco dei partecipanti inventati e delle rispettive attività preferite.",
+      "metrics": [
+        {
+          "label": "Partecipanti",
+          "value": "6"
+        },
+        {
+          "label": "Attività preferite",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Partecipante",
+        "Gruppo",
+        "Attività preferita",
+        "Presenze del mese"
+      ],
+      "rows": [
+        [
+          "Nubi",
+          "Aurora",
+          "Osservazione delle foglie",
+          "3"
+        ],
+        [
+          "Vela",
+          "Aurora",
+          "Disegno di mappe immaginarie",
+          "3"
+        ],
+        [
+          "Lumo",
+          "Aurora",
+          "Costruzione di piccoli ponti",
+          "2"
+        ],
+        [
+          "Riva",
+          "Brezza",
+          "Esperimenti con colori naturali",
+          "2"
+        ],
+        [
+          "Sera",
+          "Brezza",
+          "Osservazione delle foglie",
+          "1"
+        ],
+        [
+          "Timo",
+          "Brezza",
+          "Disegno di mappe immaginarie",
+          "2"
+        ]
+      ],
+      "form": [
+        "Partecipante",
+        "Gruppo",
+        "Attività preferita",
+        "Presenze del mese"
+      ]
+    }
+  ]
+}
